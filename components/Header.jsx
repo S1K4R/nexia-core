@@ -7,6 +7,7 @@ const links = [
   { id: "inicio", label: "Inicio" },
   { id: "nosotros", label: "Nosotros" },
   { id: "fases", label: "Fases" },
+  { id: "calculadora", label: "Calculadora" },
   { id: "resultados", label: "Resultados" },
   { id: "contacto", label: "Contacto" },
 ];
