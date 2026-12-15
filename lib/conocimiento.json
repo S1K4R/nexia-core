@@ -1,0 +1,387 @@
+[
+ {
+  "id": "Arquitectura 4 Pasos#0",
+  "nota": "Arquitectura 4 Pasos",
+  "titulo": "Arquitectura de los 4 Pasos de Nexia Core",
+  "origen": "real",
+  "texto": "# ⚙️ Arquitectura de los 4 Pasos de Nexia Core\n\nDe la Señal Física a la Decisión Ejecutiva\nNuestro método técnico transforma el comportamiento físico de las máquinas en inteligencia predictiva, siguiendo una cadena lógica de 4 etapas interconectadas."
+ },
+ {
+  "id": "Arquitectura 4 Pasos#1",
+  "nota": "Arquitectura 4 Pasos",
+  "titulo": "Arquitectura de los 4 Pasos de Nexia Core",
+  "origen": "real",
+  "texto": "## Flujo Operativo de Implementación\n\n### Paso 1: Captura en Tiempo Real (Sensores y PLCs)\n* **¿Qué hacemos?** Conectamos directamente con los controladores lógicos programables (PLCs), sensores industriales y protocolos de campo (OPC UA, Modbus, MQTT) sin interrumpir la operación.\n* **Resultado:** Eliminamos la captura manual en papel y extraemos el pulso real de la maquinaria segundo a segundo.\n* **Herramienta:** Kepware · **Detalle:** Adquisicion de Datos\n* **Responsable técnico:** Orlando\n\n### Paso 2: Organización y Contextualización\n* **¿Qué hacemos?** Los datos crudos (ej. `00142` o `78.5`) por sí solos no dicen nada. Les damos contexto operativo asociándolos a un turno, un lote de producción, un operador, una receta o un umbral de tolerancia.\n* **Resultado:** Los datos se convierten en **información estructurada** con sentido para ingeniería y gerencia.\n* **Herramienta:** Litmus · **Detalle:** Contextualizacion de Datos\n* **Responsable técnico:** Orlando\n* **Conexión conceptual:** Equivale a la *Exteriorización* del Modelo SECI.\n\n### Paso 3: Almacenamiento Histórico Masivo\n* **¿Qué hacemos?** Implementamos bases de datos especializadas en series temporales (Historian) capaces de guardar años de operación continua de miles de variables sin saturar ni volver lentos los sistemas de la fábrica.\n* **Resultado:** Creamos una **memoria institucional técnica** de la planta para auditar, comparar turnos y rastrear causas raíz.\n* **Herramienta:** Canary · **Detalle:** Historizacion de Datos\n* **Responsable técnico:** Omar\n\n### Paso 4: Predicción de Fallas y Cuellos de Botella\n* **¿Qué hacemos?** Aplicamos algoritmos de analítica avanzada y modelos predictivos sobre el historial contextualizado para detectar anomalías sutiles (vibración, temperatura, micro-paradas) **antes** de que detengan la línea de producción.\n* **Resultado:** Pasamos de \"apagar incendios\" a programar mantenimientos preventivos/predictivos, maximizando la disponibilidad de planta.\n* **Herramienta:** Seeq · **Detalle:** Analitica Predictiva y Mantenimiento Predictivo\n* **Responsable técnico:** Omar"
+ },
+ {
+  "id": "Arquitectura 4 Pasos#2",
+  "nota": "Arquitectura 4 Pasos",
+  "titulo": "Arquitectura de los 4 Pasos de Nexia Core",
+  "origen": "real",
+  "texto": "## 🗺️ Resumen en una tabla\n| Paso | Pregunta que responde | Herramienta | Modelo SECI (interpretación del equipo) |\n| :--- | :--- | :--- | :--- |\n| 1. Captura | ¿Qué está pasando ahora? | Kepware | Hace medible el saber tácito del operador |\n| 2. Contexto | ¿Dónde, cuándo y en qué lote? | Litmus | Exteriorización |\n| 3. Historial | ¿Qué pasó antes? | Canary | Combinación |\n| 4. Predicción | ¿Qué va a pasar? | Seeq | Interiorización |\n\nResultado para el cliente: menos Paradas No Programadas, mejor Eficiencia OEE y más Valor de Negocio. Problema que ataca: Datos Aislados."
+ },
+ {
+  "id": "Arquitectura 4 Pasos#3",
+  "nota": "Arquitectura 4 Pasos",
+  "titulo": "Arquitectura de los 4 Pasos de Nexia Core",
+  "origen": "real",
+  "texto": "## 🔄 Retroalimentación con la Voz del Cliente\nCada nueva implementación o problema reportado en Casos y Feedback Web alimenta las lecciones aprendidas de estos 4 pasos, evitando que el equipo de Nexia Core repita errores en futuras fábricas."
+ },
+ {
+  "id": "Canary#0",
+  "nota": "Canary",
+  "titulo": "Canary",
+  "origen": "real",
+  "texto": "# 🛠️ Canary\n\n**Qué es:** *Canary Historian*, base de datos de series de tiempo de la empresa **Canary Labs**, hecha para guardar durante años datos industriales con fecha y hora."
+ },
+ {
+  "id": "Canary#1",
+  "nota": "Canary",
+  "titulo": "Canary",
+  "origen": "real",
+  "texto": "## Qué hace\n- Guarda miles de variables por segundo comprimiéndolas, sin volver lento el sistema.\n- Permite organizar las variables por planta, línea y máquina (modelos de activos).\n- Incluye herramientas para ver tendencias y tableros (*Axiom*)."
+ },
+ {
+  "id": "Canary#2",
+  "nota": "Canary",
+  "titulo": "Canary",
+  "origen": "real",
+  "texto": "## Uso en Nexia Core\nPaso 3 de la Arquitectura 4 Pasos: Historizacion de Datos. Lo diseña Omar (arquitectura de datos). Recibe datos de Litmus y los entrega a Seeq.\n\nAlianza simulada\nCanary es un producto real; la relación comercial de Nexia Core con Canary Labs es parte del caso académico."
+ },
+ {
+  "id": "Kepware#0",
+  "nota": "Kepware",
+  "titulo": "Kepware",
+  "origen": "real",
+  "texto": "# 🛠️ Kepware\n\n**Qué es:** servidor de conectividad industrial de la empresa **PTC** (antes conocido como *KEPServerEX*). Se instala en una computadora de planta y habla con PLCs y equipos de muchas marcas gracias a su gran biblioteca de *drivers*."
+ },
+ {
+  "id": "Kepware#1",
+  "nota": "Kepware",
+  "titulo": "Kepware",
+  "origen": "real",
+  "texto": "## Qué hace\n- Lee datos de PLCs (Siemens, Allen-Bradley, Modbus, entre muchos otros).\n- Los entrega en un formato estándar, sobre todo **OPC UA**, y también puede publicarlos por MQTT.\n- Evita programar una conexión distinta para cada marca de máquina."
+ },
+ {
+  "id": "Kepware#2",
+  "nota": "Kepware",
+  "titulo": "Kepware",
+  "origen": "real",
+  "texto": "## Uso en Nexia Core\nPaso 1 de la Arquitectura 4 Pasos: Adquisicion de Datos. Lo configura Orlando."
+ },
+ {
+  "id": "Kepware#3",
+  "nota": "Kepware",
+  "titulo": "Kepware",
+  "origen": "real",
+  "texto": "## Lección del equipo [SIMULADO]\nSi el PLC está en otra subred, Kepware marca todos los datos como \"Bad\": validar red y puerto antes de configurar (ver Aportes Equipo).\n\nAlianza simulada\nKepware es un producto real; que Nexia Core sea partner o integrador es parte del caso académico."
+ },
+ {
+  "id": "Litmus#0",
+  "nota": "Litmus",
+  "titulo": "Litmus",
+  "origen": "real",
+  "texto": "# 🛠️ Litmus\n\n**Qué es:** plataforma de *Industrial Edge* de la empresa **Litmus Automation** (producto principal: *Litmus Edge*). Funciona dentro de la planta, cerca de las máquinas (\"en el borde\")."
+ },
+ {
+  "id": "Litmus#1",
+  "nota": "Litmus",
+  "titulo": "Litmus",
+  "origen": "real",
+  "texto": "## Qué hace\n- Recoge datos de máquinas y sensores.\n- Los limpia, los normaliza y les da contexto (nombres, unidades, activo, línea).\n- Puede calcular indicadores en planta (por ejemplo, Eficiencia OEE) y enviar los datos a otros sistemas como un historian o la nube."
+ },
+ {
+  "id": "Litmus#2",
+  "nota": "Litmus",
+  "titulo": "Litmus",
+  "origen": "real",
+  "texto": "## Uso en Nexia Core\nPaso 2 de la Arquitectura 4 Pasos: Contextualizacion de Datos. Lo configura Orlando junto con el personal de planta. Recibe datos de Kepware y los envía a Canary.\n\nAlianza simulada\nLitmus es un producto real; la relación comercial de Nexia Core con Litmus es parte del caso académico."
+ },
+ {
+  "id": "Seeq#0",
+  "nota": "Seeq",
+  "titulo": "Seeq",
+  "origen": "real",
+  "texto": "# 🛠️ Seeq\n\n**Qué es:** software de **analítica avanzada** para datos de procesos industriales, de la empresa **Seeq Corporation**. Se conecta a los historians (como Canary) y analiza sus datos sin copiarlos."
+ },
+ {
+  "id": "Seeq#1",
+  "nota": "Seeq",
+  "titulo": "Seeq",
+  "origen": "real",
+  "texto": "## Qué hace\n- Permite a ingenieros (sin ser programadores) buscar patrones, comparar periodos y detectar anomalías.\n- Marca periodos de interés (por ejemplo, \"cada vez que la vibración pasó el límite\") para analizarlos juntos.\n- Arma reportes y tableros para compartir con la gerencia."
+ },
+ {
+  "id": "Seeq#2",
+  "nota": "Seeq",
+  "titulo": "Seeq",
+  "origen": "real",
+  "texto": "## Uso en Nexia Core\nPaso 4 de la Arquitectura 4 Pasos: Analitica Predictiva y Mantenimiento Predictivo. Lo lidera Omar."
+ },
+ {
+  "id": "Seeq#3",
+  "nota": "Seeq",
+  "titulo": "Seeq",
+  "origen": "real",
+  "texto": "## Lección del equipo [SIMULADO]\nEn Feedback Textil San Cristobal faltó capacitación inicial: incluir siempre talleres para los usuarios del cliente.\n\nAlianza simulada\nSeeq es un producto real; la relación comercial de Nexia Core con Seeq es parte del caso académico."
+ },
+ {
+  "id": "Industria 4.0#0",
+  "nota": "Industria 4.0",
+  "titulo": "Industria 4.0",
+  "origen": "real",
+  "texto": "# 🏭 Industria 4.0\n\n**Qué es:** la \"cuarta revolución industrial\": fábricas donde máquinas, sensores y sistemas se conectan y comparten datos para decidir mejor y más rápido. El término nació en Alemania (feria de Hannover, 2011) como estrategia industrial del país."
+ },
+ {
+  "id": "Industria 4.0#1",
+  "nota": "Industria 4.0",
+  "titulo": "Industria 4.0",
+  "origen": "real",
+  "texto": "## Las cuatro revoluciones (resumen)\n1. **1.ª** Máquina de vapor (mecanización).\n2. **2.ª** Electricidad y producción en masa.\n3. **3.ª** Electrónica, PLCs y automatización.\n4. **4.ª** Conexión de todo eso con datos, nube e inteligencia artificial."
+ },
+ {
+  "id": "Industria 4.0#2",
+  "nota": "Industria 4.0",
+  "titulo": "Industria 4.0",
+  "origen": "real",
+  "texto": "## Tecnologías clave\nInternet de las Cosas IoT industrial, sistemas ciberfísicos, nube y *edge computing*, big data, analítica e IA, gemelos digitales."
+ },
+ {
+  "id": "Industria 4.0#3",
+  "nota": "Industria 4.0",
+  "titulo": "Industria 4.0",
+  "origen": "real",
+  "texto": "## Relación con Nexia Core\nLa mayoría de plantas ya están en la 3.ª revolución (tienen PLCs), pero sus datos siguen siendo Datos Aislados. Nexia Core las lleva a la 4.ª con la Arquitectura 4 Pasos, sin cambiar sus máquinas."
+ },
+ {
+  "id": "Internet de las Cosas IoT#0",
+  "nota": "Internet de las Cosas IoT",
+  "titulo": "Internet de las Cosas (IoT  IIoT)",
+  "origen": "real",
+  "texto": "# 📡 Internet de las Cosas (IoT / IIoT)\n\n**Qué es:** objetos físicos con sensores que se conectan a una red y envían datos sin intervención humana. En fábricas se le llama **IIoT** (*Industrial IoT*)."
+ },
+ {
+  "id": "Internet de las Cosas IoT#1",
+  "nota": "Internet de las Cosas IoT",
+  "titulo": "Internet de las Cosas (IoT  IIoT)",
+  "origen": "real",
+  "texto": "## En una planta industrial\n- **Sensores:** miden temperatura, vibración, presión, corriente, nivel.\n- **PLC** (*controlador lógico programable*): la \"computadora\" robusta que controla la máquina y ya tiene muchos de esos datos.\n- **Protocolos:** idiomas para comunicarse, como OPC UA, Modbus o MQTT.\n- **Gateway / edge:** equipo que recoge los datos en planta y los ordena antes de enviarlos."
+ },
+ {
+  "id": "Internet de las Cosas IoT#2",
+  "nota": "Internet de las Cosas IoT",
+  "titulo": "Internet de las Cosas (IoT  IIoT)",
+  "origen": "real",
+  "texto": "## Relación con Nexia Core\nEs la base del Paso 1, Adquisicion de Datos: sin conexión no hay datos que analizar. Herramientas: Kepware y Litmus."
+ },
+ {
+  "id": "Mantenimiento Predictivo#0",
+  "nota": "Mantenimiento Predictivo",
+  "titulo": "Mantenimiento Predictivo",
+  "origen": "real",
+  "texto": "# 🔧 Mantenimiento Predictivo\n\n**Qué es:** intervenir una máquina según su **estado real**, medido con datos, justo antes de que falle. No cuando ya se rompió, ni por calendario fijo."
+ },
+ {
+  "id": "Mantenimiento Predictivo#1",
+  "nota": "Mantenimiento Predictivo",
+  "titulo": "Mantenimiento Predictivo",
+  "origen": "real",
+  "texto": "## Los tres tipos de mantenimiento\n| Tipo | Cuándo se actúa | Problema |\n| :--- | :--- | :--- |\n| Correctivo | Cuando ya falló | Paradas largas y costosas |\n| Preventivo | Cada cierto tiempo, esté bien o mal | Se cambian piezas que aún servían |\n| **Predictivo** | Cuando los datos muestran que se acerca una falla | Requiere datos e historial |"
+ },
+ {
+  "id": "Mantenimiento Predictivo#2",
+  "nota": "Mantenimiento Predictivo",
+  "titulo": "Mantenimiento Predictivo",
+  "origen": "real",
+  "texto": "## Señales que se vigilan\nVibración (rodamientos, desbalance), temperatura, consumo eléctrico, presión, ruido y tendencia de micro-paradas."
+ },
+ {
+  "id": "Mantenimiento Predictivo#3",
+  "nota": "Mantenimiento Predictivo",
+  "titulo": "Mantenimiento Predictivo",
+  "origen": "real",
+  "texto": "## Relación con Nexia Core\nEs el resultado del Paso 4, Analitica Predictiva, con Seeq sobre el historial de Canary. Reduce Paradas No Programadas."
+ },
+ {
+  "id": "Casos y Feedback Web#0",
+  "nota": "Casos y Feedback Web",
+  "titulo": "Voz del Cliente: Opiniones Web  Casos en Planta",
+  "origen": "real",
+  "texto": "# 🌐 Voz del Cliente: Opiniones Web & Casos en Planta\n\nFlujo real Web ➔ Obsidian (funcionando desde el 14/12/2026)\n1. El cliente deja su opinión en el formulario de la página web (o escaneando el QR).\n2. La opinión se guarda en una hoja de Google Sheets.\n3. Cada 4 horas un GitHub Action la convierte en una nota Markdown dentro de 00-Inbox, con el nombre en iniciales y etiquetas sugeridas.\n4. En la Revisión semanal se clasifica, se enlaza con la Arquitectura 4 Pasos y se mueve a esta carpeta."
+ },
+ {
+  "id": "Casos y Feedback Web#1",
+  "nota": "Casos y Feedback Web",
+  "titulo": "Voz del Cliente: Opiniones Web  Casos en Planta",
+  "origen": "real",
+  "texto": "## 📊 Matriz de Casos (todos SIMULADOS)\n\n| Cliente | Canal | Problema (dolor) | Paso Nexia Core aplicado | Estado |\n| :--- | :--- | :--- | :--- | :--- |\n| Feedback Planta Lurigancho Logistica | Formulario web | Paradas inesperadas en envasado, sin visibilidad por turno | Paso 1 + Paso 4 | ✅ Implementado |\n| Feedback Plásticos del Pacifico | Formulario web | Datos en hojas de cálculo, sin OEE real | Paso 2 + Paso 3 | 🔄 Piloto en marcha |\n| Feedback Minera Central Peru | Visita / Smart Bloc | Sensores de vibración sin conexión | Paso 1 | ✅ Validado |\n| Feedback Siderurgica Chimbote | Formulario web | Sin evidencia histórica para auditoría | Paso 3 | ✅ Implementado |\n| Feedback Textil San Cristobal | Formulario web | Usuarios sin capacitación en analítica | Paso 4 | ⚠️ Mejora pendiente |\n\nLas opiniones reales que lleguen desde la web se agregan a esta tabla después de revisarlas."
+ },
+ {
+  "id": "Casos y Feedback Web#2",
+  "nota": "Casos y Feedback Web",
+  "titulo": "Voz del Cliente: Opiniones Web  Casos en Planta",
+  "origen": "real",
+  "texto": "## 🔄 Impacto en la Gestión del Conocimiento\n1. **Detección de patrones:** al agrupar opiniones por etiqueta (`#paradas-no-programadas`, `#datos-aislados`) vemos qué servicios piden más los clientes. Base del marketing predictivo de Propuestas Innovacion.\n2. **Lecciones aprendidas:** cada nota de cliente cierra con una \"Lección aprendida\" para no repetir errores en la siguiente planta.\n3. **Retroalimentación al equipo:** Fabricio filtra los comentarios y los presenta en la Revisión semanal para que Orlando y Omar ajusten las soluciones técnicas."
+ },
+ {
+  "id": "Feedback Minera Central Peru#0",
+  "nota": "Feedback Minera Central Peru",
+  "titulo": "Feedback: Minera Central Perú",
+  "origen": "simulado",
+  "texto": "# 💬 Feedback: Minera Central Perú\n\nCaso simulado\nCliente y cifras inventados para el prototipo académico. No corresponden a una empresa real.\n\n\"La captura de datos vía Kepware fue muy fluida y rápida de configurar.\""
+ },
+ {
+  "id": "Feedback Minera Central Peru#1",
+  "nota": "Feedback Minera Central Peru",
+  "titulo": "Feedback: Minera Central Perú",
+  "origen": "simulado",
+  "texto": "## Diagnóstico\n- **Problema (dolor):** Sensores de vibración de chancadoras sin conexión; lecturas anotadas a mano.\n- **Paso aplicado:** Paso 1 (Captura) de la Arquitectura 4 Pasos\n- **Relacionado con:** Kepware · Adquisicion de Datos · Mantenimiento Predictivo\n- **Estado:** ✅ Validado"
+ },
+ {
+  "id": "Feedback Minera Central Peru#2",
+  "nota": "Feedback Minera Central Peru",
+  "titulo": "Feedback: Minera Central Perú",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nEn minería las distancias y el polvo afectan la red: revisar la comunicación de campo en la primera visita."
+ },
+ {
+  "id": "Feedback Minera Central Peru#3",
+  "nota": "Feedback Minera Central Peru",
+  "titulo": "Feedback: Minera Central Perú",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Feedback Planta Lurigancho Logistica#0",
+  "nota": "Feedback Planta Lurigancho Logistica",
+  "titulo": "Feedback: Planta Lurigancho Logística",
+  "origen": "simulado",
+  "texto": "# 💬 Feedback: Planta Lurigancho Logística\n\nCaso simulado\nCliente y cifras inventados para el prototipo académico. No corresponden a una empresa real.\n\n\"Logramos reducir un 15% las paradas no programadas en la línea de envasado.\""
+ },
+ {
+  "id": "Feedback Planta Lurigancho Logistica#1",
+  "nota": "Feedback Planta Lurigancho Logistica",
+  "titulo": "Feedback: Planta Lurigancho Logística",
+  "origen": "simulado",
+  "texto": "## Diagnóstico\n- **Problema (dolor):** Paradas inesperadas en la línea de envasado y sin visibilidad por turno.\n- **Paso aplicado:** Paso 1 (Captura) + Paso 4 (Predicción) de la Arquitectura 4 Pasos\n- **Relacionado con:** Adquisicion de Datos · Analitica Predictiva · Paradas No Programadas\n- **Estado:** ✅ Implementado"
+ },
+ {
+  "id": "Feedback Planta Lurigancho Logistica#2",
+  "nota": "Feedback Planta Lurigancho Logistica",
+  "titulo": "Feedback: Planta Lurigancho Logística",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nEmpezar midiendo las paradas tal como son (Paso 1) antes de prometer predicción: sin línea base no se puede demostrar el 15 %."
+ },
+ {
+  "id": "Feedback Planta Lurigancho Logistica#3",
+  "nota": "Feedback Planta Lurigancho Logistica",
+  "titulo": "Feedback: Planta Lurigancho Logística",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Feedback Plásticos del Pacifico#0",
+  "nota": "Feedback Plásticos del Pacifico",
+  "titulo": "Feedback: Plásticos del Pacífico",
+  "origen": "simulado",
+  "texto": "# 💬 Feedback: Plásticos del Pacífico\n\nCaso simulado\nCliente y cifras inventados para el prototipo académico. No corresponden a una empresa real.\n\n\"Excelente integración entre Litmus y nuestro sistema de historial Canary.\""
+ },
+ {
+  "id": "Feedback Plásticos del Pacifico#1",
+  "nota": "Feedback Plásticos del Pacifico",
+  "titulo": "Feedback: Plásticos del Pacífico",
+  "origen": "simulado",
+  "texto": "## Diagnóstico\n- **Problema (dolor):** Datos sueltos en hojas de cálculo manuales, sin un OEE real.\n- **Paso aplicado:** Paso 2 (Contextualización) + Paso 3 (Historial) de la Arquitectura 4 Pasos\n- **Relacionado con:** Litmus · Canary · Eficiencia OEE\n- **Estado:** 🔄 Piloto en marcha"
+ },
+ {
+  "id": "Feedback Plásticos del Pacifico#2",
+  "nota": "Feedback Plásticos del Pacifico",
+  "titulo": "Feedback: Plásticos del Pacífico",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nAcordar con el cliente los nombres de las variables y de las líneas antes de configurar: evita rehacer la contextualización."
+ },
+ {
+  "id": "Feedback Plásticos del Pacifico#3",
+  "nota": "Feedback Plásticos del Pacifico",
+  "titulo": "Feedback: Plásticos del Pacífico",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Feedback Siderurgica Chimbote#0",
+  "nota": "Feedback Siderurgica Chimbote",
+  "titulo": "Feedback: Siderúrgica Chimbote",
+  "origen": "simulado",
+  "texto": "# 💬 Feedback: Siderúrgica Chimbote\n\nCaso simulado\nCliente y cifras inventados para el prototipo académico. No corresponden a una empresa real.\n\n\"La historización de datos nos permitió justificar la auditoría ISO.\""
+ },
+ {
+  "id": "Feedback Siderurgica Chimbote#1",
+  "nota": "Feedback Siderurgica Chimbote",
+  "titulo": "Feedback: Siderúrgica Chimbote",
+  "origen": "simulado",
+  "texto": "## Diagnóstico\n- **Problema (dolor):** Falta de evidencia histórica de temperaturas de proceso para auditorías.\n- **Paso aplicado:** Paso 3 (Historial) de la Arquitectura 4 Pasos\n- **Relacionado con:** Canary · Historizacion de Datos\n- **Estado:** ✅ Implementado"
+ },
+ {
+  "id": "Feedback Siderurgica Chimbote#2",
+  "nota": "Feedback Siderurgica Chimbote",
+  "titulo": "Feedback: Siderúrgica Chimbote",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nUn historial confiable no solo sirve para predecir: también es evidencia para auditorías. Es un argumento de venta adicional."
+ },
+ {
+  "id": "Feedback Siderurgica Chimbote#3",
+  "nota": "Feedback Siderurgica Chimbote",
+  "titulo": "Feedback: Siderúrgica Chimbote",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Feedback Textil San Cristobal#0",
+  "nota": "Feedback Textil San Cristobal",
+  "titulo": "Feedback: Textil San Cristóbal",
+  "origen": "simulado",
+  "texto": "# 💬 Feedback: Textil San Cristóbal\n\nCaso simulado\nCliente y cifras inventados para el prototipo académico. No corresponden a una empresa real.\n\n\"Faltó capacitación inicial para el manejo de los tableros de Seeq.\""
+ },
+ {
+  "id": "Feedback Textil San Cristobal#1",
+  "nota": "Feedback Textil San Cristobal",
+  "titulo": "Feedback: Textil San Cristóbal",
+  "origen": "simulado",
+  "texto": "## Diagnóstico\n- **Problema (dolor):** Los usuarios no sabían interpretar los tableros de analítica.\n- **Paso aplicado:** Paso 4 (Predicción) de la Arquitectura 4 Pasos\n- **Relacionado con:** Seeq · Analitica Predictiva\n- **Estado:** ⚠️ Mejora pendiente"
+ },
+ {
+  "id": "Feedback Textil San Cristobal#2",
+  "nota": "Feedback Textil San Cristobal",
+  "titulo": "Feedback: Textil San Cristóbal",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nIncluir siempre una capacitación al cliente en el plan del proyecto; la tecnología sin adopción no genera valor."
+ },
+ {
+  "id": "Feedback Textil San Cristobal#3",
+  "nota": "Feedback Textil San Cristobal",
+  "titulo": "Feedback: Textil San Cristóbal",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Calculadora y Test#0",
+  "nota": "Calculadora y Test",
+  "titulo": "Calculadora de pérdidas y Test de madurez digital",
+  "origen": "real",
+  "texto": "# Calculadora de pérdidas y Test de madurez digital\n\nHerramientas gratuitas de la web de Nexia Core, en la sección \"Calculadora\" (https://nexia-core-five.vercel.app/#calculadora)."
+ },
+ {
+  "id": "Calculadora y Test#1",
+  "nota": "Calculadora y Test",
+  "titulo": "Calculadora de pérdidas y Test de madurez digital",
+  "origen": "real",
+  "texto": "## Calculadora de pérdidas por paradas\nEstima cuánto le cuesta a una planta cada hora en que una máquina se detiene sin planearlo.\n- Datos que pide: sector, causa principal de las paradas, horas de parada no programada al mes, valor de la producción perdida por hora (S/) y costo fijo por hora parada (S/).\n- Fórmula: pérdida mensual = horas de parada × (producción perdida por hora + costo fijo por hora). Pérdida anual = mensual × 12.\n- Ahorro estimado = 15 % de la pérdida anual. El 15 % es una cifra ILUSTRATIVA de reducción de paradas, la misma que muestra la sección Resultados; no es una garantía.\n- Ejemplo: 20 h al mes × (S/ 3,000 + S/ 500) = S/ 70,000 al mes, S/ 840,000 al año y un ahorro estimado de S/ 126,000 al año.\n- Al final ofrece escribir al equipo con el resultado ya escrito."
+ },
+ {
+  "id": "Calculadora y Test#2",
+  "nota": "Calculadora y Test",
+  "titulo": "Calculadora de pérdidas y Test de madurez digital",
+  "origen": "real",
+  "texto": "## Test de madurez digital\nCinco preguntas de un minuto que indican por qué fase de Nexia Core conviene empezar.\n- Preguntas: cómo registran las paradas; si las máquinas y PLC están en red; dónde se guardan los datos de producción; si hay copias de seguridad y la red de planta separada de la de oficina; si usan los datos para anticipar fallas.\n- Cada respuesta vale 0, 1 o 2 puntos (máximo 10).\n- Nivel Básico (0 a 3 puntos): los datos aún no salen de la máquina; empezar por la Fase 1, Adquisición de datos.\n- Nivel Conectado (4 a 7 puntos): hay datos pero dispersos; seguir con las Fases 2 y 3, Contextualización e Historización.\n- Nivel Predictivo (8 a 10 puntos): la planta está lista para anticipar fallas con analítica avanzada, Fase 4."
+ }
+]

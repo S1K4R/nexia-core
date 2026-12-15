@@ -6,6 +6,7 @@ import Herramientas from "@/components/Herramientas";
 import Results from "@/components/Results";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import NexiaBot from "@/components/NexiaBot";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
       </main>
       <Footer />
       <WhatsAppButton />
+      <NexiaBot />
     </>
   );
 }
