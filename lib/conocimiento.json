@@ -28,6 +28,34 @@
   "texto": "## 🔄 Retroalimentación con la Voz del Cliente\nCada nueva implementación o problema reportado en Casos y Feedback Web alimenta las lecciones aprendidas de estos 4 pasos, evitando que el equipo de Nexia Core repita errores en futuras fábricas."
  },
  {
+  "id": "Ciberseguridad OT#0",
+  "nota": "Ciberseguridad OT",
+  "titulo": "Ciberseguridad OT",
+  "origen": "real",
+  "texto": "# 🛡️ Ciberseguridad OT\n\n**OT** (*Operational Technology*) es la tecnología que mueve la planta: PLCs, sensores, SCADA. **Ciberseguridad OT** es proteger esos equipos de accesos no autorizados. En planta un ataque no solo roba datos: puede **detener la producción**."
+ },
+ {
+  "id": "Ciberseguridad OT#1",
+  "nota": "Ciberseguridad OT",
+  "titulo": "Ciberseguridad OT",
+  "origen": "real",
+  "texto": "## Diferencia con la seguridad de oficina (IT)\n| | IT (oficina) | OT (planta) |\n| :--- | :--- | :--- |\n| Lo más importante | Proteger la información | Que la planta **no se detenga** y nadie salga herido |\n| Equipos | Se actualizan seguido | Pueden tener 15-20 años y no se pueden reiniciar fácilmente |"
+ },
+ {
+  "id": "Ciberseguridad OT#2",
+  "nota": "Ciberseguridad OT",
+  "titulo": "Ciberseguridad OT",
+  "origen": "real",
+  "texto": "## Buenas prácticas que aplicamos\n1. **Separar redes:** la red de planta no se mezcla con la de oficinas; entre ambas hay una zona intermedia controlada (modelo por niveles de la norma IEC 62443).\n2. **Solo lectura:** nuestra conexión a los PLCs lee datos, no envía órdenes.\n3. **Comunicación cifrada:** usamos OPC UA con certificados y MQTT con cifrado.\n4. **Accesos mínimos:** cada usuario ve solo lo que necesita; las cuentas tienen contraseña fuerte y registro de actividad.\n5. **El cliente decide** qué datos salen de la planta y cuáles se quedan dentro."
+ },
+ {
+  "id": "Ciberseguridad OT#3",
+  "nota": "Ciberseguridad OT",
+  "titulo": "Ciberseguridad OT",
+  "origen": "real",
+  "texto": "## Relación con Nexia Core\nEs la respuesta a la objeción \"mis datos son sensibles\" (ver Objeciones Frecuentes) y una condición para la Integracion IT OT."
+ },
+ {
   "id": "Canary#0",
   "nota": "Canary",
   "titulo": "Canary",
@@ -154,6 +182,34 @@
   "texto": "## Relación con Nexia Core\nLa mayoría de plantas ya están en la 3.ª revolución (tienen PLCs), pero sus datos siguen siendo Datos Aislados. Nexia Core las lleva a la 4.ª con la Arquitectura 4 Pasos, sin cambiar sus máquinas."
  },
  {
+  "id": "Integracion IT OT#0",
+  "nota": "Integracion IT OT",
+  "titulo": "Integración ITOT",
+  "origen": "real",
+  "texto": "# 🔗 Integración IT/OT\n\n**IT** es la tecnología de la oficina (ERP, correo, reportes, nube). **OT** es la tecnología de la planta (PLCs, sensores, SCADA). Por años trabajaron separadas: la planta producía datos y la oficina tomaba decisiones sin verlos. **Integrar IT/OT** es unir ambos mundos de forma segura."
+ },
+ {
+  "id": "Integracion IT OT#1",
+  "nota": "Integracion IT OT",
+  "titulo": "Integración ITOT",
+  "origen": "real",
+  "texto": "## Qué se gana\n- Gerencia ve producción y OEE real sin esperar reportes en Excel.\n- Mantenimiento cruza fallas con órdenes de trabajo del ERP.\n- Calidad relaciona cada lote con las condiciones de proceso con que se fabricó."
+ },
+ {
+  "id": "Integracion IT OT#2",
+  "nota": "Integracion IT OT",
+  "titulo": "Integración ITOT",
+  "origen": "real",
+  "texto": "## Cómo lo hacemos\n1. Los datos salen de la planta con Kepware y se ordenan con Litmus (Pasos 1 y 2).\n2. Se guardan en Canary (Paso 3) y se analizan en Seeq (Paso 4).\n3. Solo después se comparten con los sistemas de oficina o la nube, por una zona controlada (ver Ciberseguridad OT)."
+ },
+ {
+  "id": "Integracion IT OT#3",
+  "nota": "Integracion IT OT",
+  "titulo": "Integración ITOT",
+  "origen": "real",
+  "texto": "## Errores comunes que evitamos\n- Conectar la red de planta directo a internet.\n- Que IT cambie equipos de planta sin coordinar con producción.\n- Integrar todo de golpe en lugar de empezar con un piloto (ver Proceso de Trabajo)."
+ },
+ {
   "id": "Internet de las Cosas IoT#0",
   "nota": "Internet de las Cosas IoT",
   "titulo": "Internet de las Cosas (IoT  IIoT)",
@@ -203,6 +259,265 @@
   "texto": "## Relación con Nexia Core\nEs el resultado del Paso 4, Analitica Predictiva, con Seeq sobre el historial de Canary. Reduce Paradas No Programadas."
  },
  {
+  "id": "Preguntas Frecuentes#0",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "# ❓ Preguntas Frecuentes de Clientes\n\nRespuestas cortas a lo que más nos preguntan en planta, en la web y en reuniones de preventa."
+ },
+ {
+  "id": "Preguntas Frecuentes#1",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Qué hace Nexia Core?\nConectamos las máquinas de la planta para que sus datos lleguen a quien decide, en tiempo real. Lo hacemos con la Arquitectura 4 Pasos: capturar datos de los PLCs, darles contexto (turno, lote, línea), guardarlos en un historial y usarlos para anticipar fallas. Resolvemos el problema de los Datos Aislados."
+ },
+ {
+  "id": "Preguntas Frecuentes#2",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Qué resultados puedo esperar?\nMenos Paradas No Programadas, el OEE medido de verdad (no estimado en Excel) y decisiones basadas en datos. Ver ejemplos en Caso Exito Ensambladora Electronica, Caso Exito Farmaceutica y Caso Exito Centro de Datos."
+ },
+ {
+  "id": "Preguntas Frecuentes#3",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Cuánto tarda?\n- **Diagnóstico:** 1 a 2 semanas.\n- **Piloto en una línea:** 6 a 8 semanas, con resultados medibles.\n- **Escalar a toda la planta:** 3 a 6 meses, por etapas.\nDetalle en Proceso de Trabajo."
+ },
+ {
+  "id": "Preguntas Frecuentes#4",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Hay que parar la planta?\nNo. Nos conectamos en modo **solo lectura** a los PLCs y equipos que ya existen, con Kepware o Litmus. Los trabajos que tocan tableros se programan en paradas ya planificadas de mantenimiento."
+ },
+ {
+  "id": "Preguntas Frecuentes#5",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Tengo que cambiar mis máquinas o PLCs?\nNormalmente no. Hablamos los idiomas industriales más comunes (ver Protocolos Industriales). Solo en máquinas muy antiguas, sin comunicación, se agregan sensores IoT."
+ },
+ {
+  "id": "Preguntas Frecuentes#6",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Qué necesita el cliente?\n1. Un responsable de planta (jefe de mantenimiento o producción) como contraparte.\n2. Acceso a la red de planta y a la lista de PLCs y señales.\n3. Una computadora o servidor en planta para el software de conexión.\n4. Un problema concreto a resolver (por ejemplo, paradas en una línea)."
+ },
+ {
+  "id": "Preguntas Frecuentes#7",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Mis datos están seguros?\nSí. Separamos la red de planta de la red de oficinas, ciframos las comunicaciones y el cliente decide qué datos salen de la planta. Ver Ciberseguridad OT."
+ },
+ {
+  "id": "Preguntas Frecuentes#8",
+  "nota": "Preguntas Frecuentes",
+  "titulo": "Preguntas Frecuentes de Clientes",
+  "origen": "real",
+  "texto": "## ¿Trabajan con mi sector?\nAtendemos minería, manufactura, alimentos, logística, electrónica, farmacéutica y centros de datos, entre otros. Ver Sectores que Atendemos."
+ },
+ {
+  "id": "Proceso de Trabajo#0",
+  "nota": "Proceso de Trabajo",
+  "titulo": "Proceso de Trabajo con el Cliente",
+  "origen": "real",
+  "texto": "# 🗺️ Proceso de Trabajo con el Cliente\n\nCómo llevamos un proyecto desde la primera reunión hasta toda la planta. Siempre empezamos pequeño, medimos y luego crecemos."
+ },
+ {
+  "id": "Proceso de Trabajo#1",
+  "nota": "Proceso de Trabajo",
+  "titulo": "Proceso de Trabajo con el Cliente",
+  "origen": "real",
+  "texto": "## Etapa 1: Diagnóstico (1 a 2 semanas)\n- Visita a planta y entrevistas con producción y mantenimiento.\n- Inventario de máquinas, PLCs, protocolos y redes.\n- Elegimos **un problema y una línea** con impacto visible (por ejemplo, la línea con más paradas).\n- **Entregable:** mapa de datos actual y propuesta de piloto con metas medibles."
+ },
+ {
+  "id": "Proceso de Trabajo#2",
+  "nota": "Proceso de Trabajo",
+  "titulo": "Proceso de Trabajo con el Cliente",
+  "origen": "real",
+  "texto": "## Etapa 2: Piloto en una línea (6 a 8 semanas)\n- Aplicamos la Arquitectura 4 Pasos en esa línea: Adquisicion de Datos, Contextualizacion de Datos, Historizacion de Datos y Analitica Predictiva.\n- Sin parar la planta: conexión en solo lectura.\n- Tablero en tiempo real con OEE y paradas por turno.\n- **Entregable:** resultados del piloto comparados con la situación inicial."
+ },
+ {
+  "id": "Proceso de Trabajo#3",
+  "nota": "Proceso de Trabajo",
+  "titulo": "Proceso de Trabajo con el Cliente",
+  "origen": "real",
+  "texto": "## Etapa 3: Escalar (3 a 6 meses)\n- Replicamos lo que funcionó en las demás líneas, una por una.\n- Integramos los datos con los sistemas de gestión de la empresa (ver Integracion IT OT).\n- Capacitamos a los usuarios para que lean e interpreten los datos.\n- **Entregable:** planta conectada y modelos predictivos activos."
+ },
+ {
+  "id": "Proceso de Trabajo#4",
+  "nota": "Proceso de Trabajo",
+  "titulo": "Proceso de Trabajo con el Cliente",
+  "origen": "real",
+  "texto": "## Etapa 4: Mejora continua\nRevisión periódica de resultados, nuevos casos de uso y lecciones aprendidas que se guardan en la bóveda."
+ },
+ {
+  "id": "Protocolos Industriales#0",
+  "nota": "Protocolos Industriales",
+  "titulo": "Protocolos Industriales (en palabras simples)",
+  "origen": "real",
+  "texto": "# 🔌 Protocolos Industriales (en palabras simples)\n\nUn **protocolo** es el idioma que usan las máquinas para comunicarse. En una planta conviven varios idiomas; parte de nuestro trabajo es traducirlos a uno común en el Paso 1 de la Arquitectura 4 Pasos."
+ },
+ {
+  "id": "Protocolos Industriales#1",
+  "nota": "Protocolos Industriales",
+  "titulo": "Protocolos Industriales (en palabras simples)",
+  "origen": "real",
+  "texto": "## Los tres más usados\n| Protocolo | Idea simple | Dónde se usa |\n| :--- | :--- | :--- |\n| **Modbus** | El \"idioma antiguo y universal\": sencillo, muchas máquinas lo hablan | Equipos antiguos, medidores de energía, variadores |\n| **OPC UA** | El \"traductor estándar\": ordena los datos con nombre, unidad y contexto, y es seguro | Entre PLCs, SCADA y software industrial |\n| **MQTT** | El \"sistema de mensajería\": cada equipo publica sus datos y quien los necesita se suscribe | Sensores IoT, envío a la nube, redes con poca señal |"
+ },
+ {
+  "id": "Protocolos Industriales#2",
+  "nota": "Protocolos Industriales",
+  "titulo": "Protocolos Industriales (en palabras simples)",
+  "origen": "real",
+  "texto": "## Cómo los usamos en Nexia Core\n- Kepware lee a los PLCs en su idioma (Modbus, Siemens, Allen-Bradley…) y lo entrega en **OPC UA**.\n- Litmus recibe esos datos, les da contexto y puede publicarlos por **MQTT**.\n- Así cualquier marca de máquina termina hablando el mismo idioma y llega a Canary y Seeq."
+ },
+ {
+  "id": "Protocolos Industriales#3",
+  "nota": "Protocolos Industriales",
+  "titulo": "Protocolos Industriales (en palabras simples)",
+  "origen": "real",
+  "texto": "## Otros que se encuentran en planta\nProfinet y EtherNet/IP (redes de PLCs de Siemens y Rockwell) y BACnet (edificios y climatización, como en Caso Exito Centro de Datos)."
+ },
+ {
+  "id": "Sectores que Atendemos#0",
+  "nota": "Sectores que Atendemos",
+  "titulo": "Sectores que Atendemos",
+  "origen": "real",
+  "texto": "# 🏭 Sectores que Atendemos\n\nLa Arquitectura 4 Pasos sirve en cualquier industria con máquinas que generan datos. Estos son los sectores donde más valor aportamos y el dolor típico de cada uno.\n\n| Sector | Dolor típico | Cómo ayudamos | Caso de referencia |\n| :--- | :--- | :--- | :--- |\n| ⛏️ **Minería** | Fallas en chancadoras, fajas y molinos; equipos lejanos | Vibración y temperatura en tiempo real, predicción de fallas | Feedback Minera Central Peru |\n| 🧵 **Textil** | Paradas en telares, poca visibilidad por turno | OEE por máquina y capacitación en analítica | Feedback Textil San Cristobal |\n| 🧴 **Plásticos** | Datos en hojas de cálculo, merma en inyección | Contexto por lote y OEE real | Feedback Plásticos del Pacifico |\n| 🔥 **Siderurgia** | Temperaturas críticas, auditorías | Historial confiable como evidencia | Feedback Siderurgica Chimbote |\n| 🚚 **Logística** | Paradas en envasado y despacho | Alertas tempranas y visibilidad por turno | Feedback Planta Lurigancho Logistica |\n| 🥫 **Alimentos y bebidas** | Merma, trazabilidad de lotes, cadena de frío | Trazabilidad por lote y control de temperaturas | — |\n| 💻 **Electrónica** | Defectos en líneas de ensamble, muchos equipos distintos | Unificar datos de máquinas y detectar defectos temprano | Caso Exito Ensambladora Electronica |\n| 💊 **Farmacéutica** | Control estricto de condiciones y registros para auditoría | Historial completo e inalterable de cada lote | Caso Exito Farmaceutica |\n| 🖥️ **Centros de datos** | Fallas de climatización y energía, servidores en riesgo | Monitoreo de enfriamiento y predicción de fallas | Caso Exito Centro de Datos |"
+ },
+ {
+  "id": "Caso Exito Centro de Datos#0",
+  "nota": "Caso Exito Centro de Datos",
+  "titulo": "Caso de éxito: Centro de datos corporativo",
+  "origen": "simulado",
+  "texto": "# 🏆 Caso de éxito: Centro de datos corporativo\n\n\"Nos enteramos de que un equipo de aire acondicionado iba a fallar dos semanas antes de que pasara.\""
+ },
+ {
+  "id": "Caso Exito Centro de Datos#1",
+  "nota": "Caso Exito Centro de Datos",
+  "titulo": "Caso de éxito: Centro de datos corporativo",
+  "origen": "simulado",
+  "texto": "## Situación inicial\n- Centro de datos con equipos de climatización, UPS (energía de respaldo) y generadores, cada uno con su propio panel.\n- Las fallas de enfriamiento ponían en riesgo los servidores; el mantenimiento era por calendario (preventivo).\n- Los datos de energía y temperatura no se cruzaban entre sí."
+ },
+ {
+  "id": "Caso Exito Centro de Datos#2",
+  "nota": "Caso Exito Centro de Datos",
+  "titulo": "Caso de éxito: Centro de datos corporativo",
+  "origen": "simulado",
+  "texto": "## Qué hicimos\n1. **Paso 1:** leímos climatización, UPS y medidores de energía con Kepware por Modbus y BACnet (ver Protocolos Industriales).\n2. **Paso 2:** con Litmus ordenamos los datos por sala, rack y equipo.\n3. **Paso 3:** historial de temperaturas y consumo en Canary.\n4. **Paso 4:** con Seeq detectamos el patrón de consumo y vibración que aparece antes de la falla de un compresor."
+ },
+ {
+  "id": "Caso Exito Centro de Datos#3",
+  "nota": "Caso Exito Centro de Datos",
+  "titulo": "Caso de éxito: Centro de datos corporativo",
+  "origen": "simulado",
+  "texto": "## Resultados (6 meses)\n- **Cero** caídas por falla de climatización (antes, 2 incidentes al año).\n- **≈12 % menos** consumo de energía en enfriamiento al ajustar temperaturas con datos.\n- Mantenimiento por estado real en lugar de por calendario."
+ },
+ {
+  "id": "Caso Exito Centro de Datos#4",
+  "nota": "Caso Exito Centro de Datos",
+  "titulo": "Caso de éxito: Centro de datos corporativo",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nLa Arquitectura 4 Pasos no es solo para fábricas: cualquier instalación crítica con equipos que se desgastan se beneficia del Mantenimiento Predictivo."
+ },
+ {
+  "id": "Caso Exito Centro de Datos#5",
+  "nota": "Caso Exito Centro de Datos",
+  "titulo": "Caso de éxito: Centro de datos corporativo",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Caso Exito Ensambladora Electronica#0",
+  "nota": "Caso Exito Ensambladora Electronica",
+  "titulo": "Caso de éxito: Ensambladora de equipos electrónicos",
+  "origen": "simulado",
+  "texto": "# 🏆 Caso de éxito: Ensambladora de equipos electrónicos\n\n\"Antes sabíamos que había defectos al final del día. Ahora la línea nos avisa en el momento.\""
+ },
+ {
+  "id": "Caso Exito Ensambladora Electronica#1",
+  "nota": "Caso Exito Ensambladora Electronica",
+  "titulo": "Caso de éxito: Ensambladora de equipos electrónicos",
+  "origen": "simulado",
+  "texto": "## Situación inicial\n- Línea de ensamble de tarjetas electrónicas con máquinas de **cinco marcas distintas**, cada una con su propio software.\n- Los defectos se detectaban recién en la prueba final; el reproceso era alto.\n- Nadie podía relacionar un defecto con la máquina o el turno que lo causó (Datos Aislados)."
+ },
+ {
+  "id": "Caso Exito Ensambladora Electronica#2",
+  "nota": "Caso Exito Ensambladora Electronica",
+  "titulo": "Caso de éxito: Ensambladora de equipos electrónicos",
+  "origen": "simulado",
+  "texto": "## Qué hicimos\n1. **Paso 1:** unificamos las cinco marcas con Kepware usando OPC UA.\n2. **Paso 2:** con Litmus etiquetamos cada dato con lote, turno y estación.\n3. **Paso 3:** guardamos el historial en Canary.\n4. **Paso 4:** con Seeq encontramos que la temperatura del horno de soldadura se desviaba antes de cada lote defectuoso y creamos una alerta temprana.\nPiloto en una línea en 7 semanas, siguiendo el Proceso de Trabajo."
+ },
+ {
+  "id": "Caso Exito Ensambladora Electronica#3",
+  "nota": "Caso Exito Ensambladora Electronica",
+  "titulo": "Caso de éxito: Ensambladora de equipos electrónicos",
+  "origen": "simulado",
+  "texto": "## Resultados (6 meses)\n- **≈30 % menos** tarjetas con reproceso.\n- **≈20 % menos** paradas no programadas en la línea.\n- OEE medido en tiempo real por primera vez: subió de ≈62 % a ≈71 %."
+ },
+ {
+  "id": "Caso Exito Ensambladora Electronica#4",
+  "nota": "Caso Exito Ensambladora Electronica",
+  "titulo": "Caso de éxito: Ensambladora de equipos electrónicos",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nEn electrónica el problema no es la falta de datos, sino que cada máquina los guarda en su propio formato. Unificar el idioma fue el 80 % del valor."
+ },
+ {
+  "id": "Caso Exito Ensambladora Electronica#5",
+  "nota": "Caso Exito Ensambladora Electronica",
+  "titulo": "Caso de éxito: Ensambladora de equipos electrónicos",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Caso Exito Farmaceutica#0",
+  "nota": "Caso Exito Farmaceutica",
+  "titulo": "Caso de éxito: Laboratorio farmacéutico",
+  "origen": "simulado",
+  "texto": "# 🏆 Caso de éxito: Laboratorio farmacéutico\n\n\"La auditoría que antes nos tomaba una semana de buscar papeles ahora se resuelve con un reporte.\""
+ },
+ {
+  "id": "Caso Exito Farmaceutica#1",
+  "nota": "Caso Exito Farmaceutica",
+  "titulo": "Caso de éxito: Laboratorio farmacéutico",
+  "origen": "simulado",
+  "texto": "## Situación inicial\n- Planta de producción de tabletas con salas limpias y control estricto de temperatura, humedad y presión.\n- Los registros se llenaban **a mano** y se archivaban en papel; en cada auditoría había que reconstruir la historia de cada lote.\n- Las desviaciones se descubrían tarde, cuando el lote ya estaba terminado."
+ },
+ {
+  "id": "Caso Exito Farmaceutica#2",
+  "nota": "Caso Exito Farmaceutica",
+  "titulo": "Caso de éxito: Laboratorio farmacéutico",
+  "origen": "simulado",
+  "texto": "## Qué hicimos\n1. **Paso 1 y 2:** conectamos sensores y equipos de proceso con Kepware y Litmus, asociando cada dato al lote y a la sala.\n2. **Paso 3:** historial completo e inalterable en Canary (Historizacion de Datos).\n3. **Paso 4:** alertas con Seeq cuando una condición se acerca al límite, antes de salirse de especificación.\nTodo con conexión de solo lectura y red de planta separada (ver Ciberseguridad OT)."
+ },
+ {
+  "id": "Caso Exito Farmaceutica#3",
+  "nota": "Caso Exito Farmaceutica",
+  "titulo": "Caso de éxito: Laboratorio farmacéutico",
+  "origen": "simulado",
+  "texto": "## Resultados (6 meses)\n- Preparación de auditorías: de **≈5 días a menos de 1 día**.\n- **≈40 % menos** lotes con desviaciones de temperatura o humedad.\n- Cero registros perdidos o ilegibles."
+ },
+ {
+  "id": "Caso Exito Farmaceutica#4",
+  "nota": "Caso Exito Farmaceutica",
+  "titulo": "Caso de éxito: Laboratorio farmacéutico",
+  "origen": "simulado",
+  "texto": "## Lección aprendida\nEn sectores regulados el historial vale tanto como la predicción: es la evidencia que exige el auditor. Igual que en Feedback Siderurgica Chimbote."
+ },
+ {
+  "id": "Caso Exito Farmaceutica#5",
+  "nota": "Caso Exito Farmaceutica",
+  "titulo": "Caso de éxito: Laboratorio farmacéutico",
+  "origen": "simulado",
+  "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Omar"
+ },
+ {
   "id": "Casos y Feedback Web#0",
   "nota": "Casos y Feedback Web",
   "titulo": "Voz del Cliente: Opiniones Web  Casos en Planta",
@@ -218,6 +533,13 @@
  },
  {
   "id": "Casos y Feedback Web#2",
+  "nota": "Casos y Feedback Web",
+  "titulo": "Voz del Cliente: Opiniones Web  Casos en Planta",
+  "origen": "real",
+  "texto": "## 🏆 Casos de éxito\n| Caso | Problema | Resultado principal |\n| :--- | :--- | :--- |\n| Caso Exito Ensambladora Electronica | Defectos detectados tarde, máquinas de 5 marcas | ≈30 % menos reproceso |\n| Caso Exito Farmaceutica | Registros en papel, auditorías lentas | Auditorías de ≈5 días a menos de 1 |\n| Caso Exito Centro de Datos | Fallas de climatización | Cero caídas por enfriamiento |\n\nPara preventa: Objeciones Frecuentes · Sectores que Atendemos"
+ },
+ {
+  "id": "Casos y Feedback Web#3",
   "nota": "Casos y Feedback Web",
   "titulo": "Voz del Cliente: Opiniones Web  Casos en Planta",
   "origen": "real",
@@ -362,6 +684,55 @@
   "titulo": "Feedback: Textil San Cristóbal",
   "origen": "simulado",
   "texto": "## Seguimiento\n- **Relación con el cliente:** Fabricio\n- **Revisión técnica:** Orlando"
+ },
+ {
+  "id": "Objeciones Frecuentes#0",
+  "nota": "Objeciones Frecuentes",
+  "titulo": "Objeciones Frecuentes (y cómo responderlas)",
+  "origen": "real",
+  "texto": "# 🗣️ Objeciones Frecuentes (y cómo responderlas)\n\nLo que suelen decir los clientes antes de decidir, con la respuesta de consultor. La idea no es \"ganar la discusión\", sino entender la duda y responder con hechos."
+ },
+ {
+  "id": "Objeciones Frecuentes#1",
+  "nota": "Objeciones Frecuentes",
+  "titulo": "Objeciones Frecuentes (y cómo responderlas)",
+  "origen": "real",
+  "texto": "## \"Es caro\"\n**Respuesta:** \"Entiendo. Por eso no proponemos un proyecto grande de entrada. Empezamos con un piloto en una sola línea, con metas medibles. Una sola hora de parada no programada en su línea suele costar más que el piloto. Si los datos no muestran el beneficio, no se escala.\"\n- Apoyo: calculadora de pérdidas de la web, Valor de Negocio, Proceso de Trabajo."
+ },
+ {
+  "id": "Objeciones Frecuentes#2",
+  "nota": "Objeciones Frecuentes",
+  "titulo": "Objeciones Frecuentes (y cómo responderlas)",
+  "origen": "real",
+  "texto": "## \"No quiero parar la planta\"\n**Respuesta:** \"No hace falta. Nos conectamos en solo lectura a los equipos que ya tiene. Lo que requiera tocar tableros lo hacemos en sus paradas de mantenimiento ya planificadas.\"\n- Apoyo: Preguntas Frecuentes, Kepware."
+ },
+ {
+  "id": "Objeciones Frecuentes#3",
+  "nota": "Objeciones Frecuentes",
+  "titulo": "Objeciones Frecuentes (y cómo responderlas)",
+  "origen": "real",
+  "texto": "## \"Mis datos son sensibles\"\n**Respuesta:** \"Tiene toda la razón en cuidarlos. Separamos la red de planta de la de oficina, ciframos las comunicaciones y usted decide qué datos salen y cuáles se quedan en planta. Nuestra conexión no puede enviar órdenes a sus máquinas.\"\n- Apoyo: Ciberseguridad OT, Integracion IT OT."
+ },
+ {
+  "id": "Objeciones Frecuentes#4",
+  "nota": "Objeciones Frecuentes",
+  "titulo": "Objeciones Frecuentes (y cómo responderlas)",
+  "origen": "real",
+  "texto": "## \"Mis máquinas son antiguas\"\n**Respuesta:** \"Es lo más común. La mayoría habla Modbus u otro protocolo que podemos leer. Si alguna no tiene comunicación, se le agregan sensores sin modificarla.\"\n- Apoyo: Protocolos Industriales, Internet de las Cosas IoT."
+ },
+ {
+  "id": "Objeciones Frecuentes#5",
+  "nota": "Objeciones Frecuentes",
+  "titulo": "Objeciones Frecuentes (y cómo responderlas)",
+  "origen": "real",
+  "texto": "## \"Mi personal no sabe analizar datos\"\n**Respuesta:** \"No necesita ser experto. Entregamos tableros simples y capacitamos al equipo durante el piloto. Aprendimos esto en Feedback Textil San Cristobal.\""
+ },
+ {
+  "id": "Objeciones Frecuentes#6",
+  "nota": "Objeciones Frecuentes",
+  "titulo": "Objeciones Frecuentes (y cómo responderlas)",
+  "origen": "real",
+  "texto": "## \"Ya tenemos un SCADA / ya tenemos Excel\"\n**Respuesta:** \"Perfecto, no lo reemplazamos: lo aprovechamos. El SCADA muestra el presente; nosotros sumamos el historial, el contexto por lote y turno, y la predicción.\"\n- Apoyo: Arquitectura 4 Pasos, Datos Aislados."
  },
  {
   "id": "Calculadora y Test#0",

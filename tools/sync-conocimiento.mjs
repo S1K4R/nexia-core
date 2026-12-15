@@ -30,7 +30,12 @@ const limpiar = (texto) =>
     .replace(/\n{3,}/g, "\n\n")
     .trim();
 
-const origenDe = (texto) => (texto.match(/^origen:\s*(\w+)/m) || [])[1] || "real";
+// Los casos de clientes (feedback y casos de éxito) son ejemplos del prototipo académico:
+// el bot los presenta como "casos de ejemplo", aunque la nota no lo diga.
+const origenDe = (texto) =>
+  /^tipo:\s*(caso-de-exito|comentario_cliente)/m.test(texto)
+    ? "simulado"
+    : (texto.match(/^origen:\s*(\w+)/m) || [])[1] || "real";
 
 const fragmentos = [];
 const archivos = [
