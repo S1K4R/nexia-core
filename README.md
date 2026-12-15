@@ -66,3 +66,6 @@ Esto regenera `app/icon.png`, `app/apple-icon.png` y `public/og.png`.
 ## Regenerar el QR
 
 Con la URL final, genera el QR con corrección de errores alta (H), módulos en `#26292C` sobre blanco, en PNG y SVG dentro de `qr/`. Tamaño mínimo impreso: 2 × 2 cm, sin invertir colores.
+
+## NexiaBot
+Chatbot RAG flotante de la web. Cómo funciona y cómo actualizar su conocimiento: [docs/nexiabot.md](docs/nexiabot.md).
