@@ -116,7 +116,7 @@ export async function POST(req) {
   const acepta = /^\s*(s[ií]|claro|ok|dale|por favor|de acuerdo|me interesa)(?![a-zñáéíóú])/i.test(ultima) && /(especialista|contact|equipo|llamada)/i.test(botPrevio);
   const derivar = pide || acepta;
   const modo = derivar
-    ? "MODO DERIVACIÓN: el cliente será derivado a una persona del equipo. Responde en 1 o 2 frases amables, sin hacer preguntas y sin nombrar a nadie (el sistema agrega el nombre)."
+    ? "MODO DERIVACIÓN: el cliente será derivado a una persona del equipo. Responde en 1 o 2 frases amables diciendo que una persona del equipo le contactará pronto, sin hacer preguntas y sin nombrar a nadie (el sistema agrega el nombre)."
     : "No digas que derivas al cliente. Si encaja, puedes ofrecer al final que un especialista del equipo le contacte.";
 
   // 2) AUMENTAR: se agrega ese conocimiento a las instrucciones.
@@ -146,7 +146,7 @@ export async function POST(req) {
   let derivadoA = null;
   if (derivar) {
     derivadoA = EQUIPO[Math.floor(Math.random() * EQUIPO.length)];
-    texto += `\n\nLe derivo con ${derivadoA}, de nuestro equipo, quien se pondrá en contacto con usted a la brevedad.`;
+    texto += `\n\nLe derivo con ${derivadoA}, de nuestro equipo.`;
   }
 
   const fuentes = [...new Map(fragmentos.map((f) => [f.nota, { nota: f.nota, origen: f.origen }])).values()];
