@@ -30,7 +30,7 @@ function limitado(ip) {
 }
 
 async function conGemini(sistema, mensajes) {
-  const modelos = [process.env.GEMINI_MODEL || "gemini-flash-latest", "gemini-flash-lite-latest"];
+  const modelos = [process.env.GEMINI_MODEL || "gemini-flash-lite-latest", "gemini-flash-latest"];
   let ultimo = "";
   for (const modelo of modelos) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
@@ -39,11 +39,13 @@ async function conGemini(sistema, mensajes) {
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: sistema }] },
         contents: mensajes.map((m) => ({ role: m.rol === "bot" ? "model" : "user", parts: [{ text: m.texto }] })),
-        generationConfig: { temperature: 0.3, maxOutputTokens: 600 },
+        generationConfig: { temperature: 0.3, maxOutputTokens: 2048 },
       }),
     });
     if (r.ok) {
       const j = await r.json();
+      const fin = j.candidates?.[0]?.finishReason;
+      if (fin && fin !== "STOP") console.warn(`NexiaBot: ${modelo} terminó con ${fin}`);
       return (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
     }
     ultimo = `Gemini ${modelo}: ${r.status}`;

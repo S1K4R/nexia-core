@@ -18,7 +18,7 @@
 | Variable | Uso |
 |---|---|
 | `GEMINI_API_KEY` | Clave gratis de Google AI Studio (principal) |
-| `GEMINI_MODEL` | Opcional. Por defecto `gemini-flash-latest`; si hay límite, reintenta con `gemini-flash-lite-latest` |
+| `GEMINI_MODEL` | Opcional. Por defecto `gemini-flash-lite-latest` (rápido); si hay límite, reintenta con `gemini-flash-latest` |
 | `GROQ_API_KEY` | Opcional. Respaldo si Gemini falla, o principal si no hay clave de Gemini |
 | `GROQ_MODEL` | Opcional. Por defecto `llama-3.3-70b-versatile` |
 
