@@ -24,7 +24,7 @@ export default function Footer() {
       <section id="contacto" className="bg-carbon py-20 text-white">
         <div className="mx-auto max-w-6xl px-5">
           <p className="text-sm font-bold uppercase tracking-widest text-amarillo">Contacto</p>
-          <h2 className="mt-2 text-3xl font-extrabold sm:text-4xl">Conversemos sobre tu planta</h2>
+          <h2 className="mt-2 text-3xl font-extrabold sm:text-4xl">Conversemos sobre su planta</h2>
           <ul className="mt-8 grid gap-4 md:grid-cols-3">
             <li className="flex items-center gap-3 rounded-lg border border-white/15 p-4"><Mail className="text-amarillo" aria-hidden="true" /><a href={`mailto:${config.correo}`} className="break-all hover:text-amarillo">{config.correo}</a></li>
             <li className="flex items-center gap-3 rounded-lg border border-white/15 p-4"><Phone className="text-amarillo" aria-hidden="true" /><a href={`tel:${config.telefono.replace(/\s/g, "")}`} className="hover:text-amarillo">{config.telefono}</a></li>

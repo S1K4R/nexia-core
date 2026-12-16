@@ -24,7 +24,7 @@ export default function Hero() {
           </h1>
           <p className="mt-5 text-xl font-semibold italic">Conectamos el piso de fábrica con la inteligencia de negocio.</p>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-carbon/85">
-            Integramos tus sistemas de producción aislados para capturar, analizar y predecir datos en tiempo real, aumentando la rentabilidad y eliminando los tiempos de inactividad.
+            Integramos sus sistemas de producción aislados para capturar, analizar y predecir datos en tiempo real, aumentando la rentabilidad y eliminando los tiempos de inactividad.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href="#fases" className="btn-accent inline-flex min-h-12 items-center gap-2 rounded bg-amarillo px-6 font-bold text-carbon">

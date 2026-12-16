@@ -32,7 +32,7 @@ export default function Calculadora() {
     ev.preventDefault();
     const h = Number(horas), p = Number(produccion), f = Number(fijo);
     if (!(h > 0) || !(p >= 0) || !(f >= 0) || h > 744) {
-      setError("Revisa los números: las horas deben ser mayores que 0 (máximo 744 al mes) y los montos no pueden ser negativos.");
+      setError("Revise los números: las horas deben ser mayores que 0 (máximo 744 al mes) y los montos no pueden ser negativos.");
       setResultado(null);
       return;
     }
@@ -55,7 +55,7 @@ export default function Calculadora() {
     <div className="grid gap-6 lg:grid-cols-2">
       <form onSubmit={calcular} noValidate className="rounded-lg border border-estructura bg-white p-6 shadow-sm">
         <h3 className="flex items-center gap-2 text-xl font-bold"><Calculator size={22} aria-hidden="true" /> Calculadora de pérdidas por paradas</h3>
-        <p className="mt-1 text-sm text-carbon/75">¿Cuánto le cuesta a tu planta cada hora que una máquina se detiene sin planearlo?</p>
+        <p className="mt-1 text-sm text-carbon/75">¿Cuánto le cuesta a su planta cada hora que una máquina se detiene sin planearlo?</p>
 
         <div className="mt-4 grid gap-4 sm:grid-cols-2">
           <div>
@@ -100,11 +100,11 @@ export default function Calculadora() {
             <p className="text-sm font-bold uppercase tracking-widest text-amarillo">Cómo se calcula</p>
             <p className="mt-3 text-white/85">Pérdida mensual = horas paradas × (producción por hora + personal y energía por hora).</p>
             <p className="mt-2 text-white/85">Ejemplo: 20 h × (S/ 3,000 + S/ 500) = <strong className="text-amarillo">S/ 70,000 al mes</strong>.</p>
-            <p className="mt-6 text-white/70">Llena tus datos y pulsa “Calcular”.</p>
+            <p className="mt-6 text-white/70">Llene sus datos y pulse “Calcular”.</p>
           </div>
         ) : (
           <div>
-            <p className="text-sm font-bold uppercase tracking-widest text-amarillo">Tu resultado</p>
+            <p className="text-sm font-bold uppercase tracking-widest text-amarillo">Su resultado</p>
             <dl className="mt-4 space-y-4">
               <div><dt className="text-white/75">Pérdida al mes</dt><dd className="font-titulo text-3xl font-extrabold">{soles(resultado.mensual)}</dd></div>
               <div><dt className="text-white/75">Pérdida al año</dt><dd className="font-titulo text-4xl font-extrabold text-amarillo">{soles(resultado.anual)}</dd></div>

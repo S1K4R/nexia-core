@@ -14,8 +14,8 @@ const preguntas = [
 
 const niveles = [
   { max: 3, nombre: "Básico", texto: "Los datos todavía no salen de la máquina. Lo primero es conectarla y capturar datos de forma segura.", fase: "Fase 1: Adquisición de datos" },
-  { max: 7, nombre: "Conectado", texto: "Ya tienes datos, pero están dispersos. El siguiente paso es ordenarlos y guardarlos en un historial confiable.", fase: "Fases 2 y 3: Contextualización e Historización" },
-  { max: 10, nombre: "Predictivo", texto: "Tu planta está lista para anticipar fallas con analítica avanzada.", fase: "Fase 4: Predicción" },
+  { max: 7, nombre: "Conectado", texto: "Ya tiene datos, pero están dispersos. El siguiente paso es ordenarlos y guardarlos en un historial confiable.", fase: "Fases 2 y 3: Contextualización e Historización" },
+  { max: 10, nombre: "Predictivo", texto: "Su planta está lista para anticipar fallas con analítica avanzada.", fase: "Fase 4: Predicción" },
 ];
 
 export default function TestMadurez() {
@@ -35,7 +35,7 @@ export default function TestMadurez() {
   return (
     <form onSubmit={evaluar} className="rounded-lg border border-estructura bg-white p-6 shadow-sm">
       <h3 className="flex items-center gap-2 text-xl font-bold"><Gauge size={22} aria-hidden="true" /> Test de madurez digital (1 minuto)</h3>
-      <p className="mt-1 text-sm text-carbon/75">Responde 5 preguntas y te decimos por qué fase de Nexia Core empezar.</p>
+      <p className="mt-1 text-sm text-carbon/75">Responda 5 preguntas y le decimos por qué fase de Nexia Core empezar.</p>
       <div className="mt-4 grid gap-5 md:grid-cols-2">
         {preguntas.map((p, i) => (
           <fieldset key={p.q}>
@@ -54,11 +54,11 @@ export default function TestMadurez() {
       <button type="submit" disabled={!completo} className="mt-5 inline-flex min-h-12 items-center gap-2 rounded bg-amarillo px-6 font-bold text-carbon disabled:opacity-50">
         <Gauge size={18} aria-hidden="true" /> Ver mi nivel
       </button>
-      {!completo && <p className="mt-2 text-xs text-carbon/60">Responde las 5 preguntas para ver tu nivel.</p>}
+      {!completo && <p className="mt-2 text-xs text-carbon/60">Responda las 5 preguntas para ver su nivel.</p>}
       <div aria-live="polite">
         {nivel && (
           <div className="mt-5 rounded-lg border-l-8 border-amarillo bg-estructura/60 p-5">
-            <p className="text-sm text-carbon/75">Tu nivel ({nivel.puntos} de 10 puntos)</p>
+            <p className="text-sm text-carbon/75">Su nivel ({nivel.puntos} de 10 puntos)</p>
             <p className="font-titulo text-3xl font-extrabold">{nivel.nombre}</p>
             <p className="mt-2 text-carbon/85">{nivel.texto}</p>
             <p className="mt-2 font-semibold">Te recomendamos empezar por: {nivel.fase}</p>

@@ -14,9 +14,9 @@ export default function OpinionForm() {
 
   const validate = () => {
     const e = {};
-    if (nombre.trim().length < 2) e.nombre = "Escribe tu nombre (mínimo 2 letras).";
-    if (!rating) e.rating = "Elige una valoración de 1 a 5 estrellas.";
-    if (comentario.trim().length < 10) e.comentario = "Cuéntanos tu opinión (mínimo 10 caracteres).";
+    if (nombre.trim().length < 2) e.nombre = "Escriba su nombre (mínimo 2 letras).";
+    if (!rating) e.rating = "Elija una valoración de 1 a 5 estrellas.";
+    if (comentario.trim().length < 10) e.comentario = "Cuéntenos su opinión (mínimo 10 caracteres).";
     return e;
   };
 
@@ -66,7 +66,7 @@ export default function OpinionForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate className="relative overflow-hidden rounded-lg border border-estructura bg-white p-6 shadow-sm">
-      <h3 className="text-xl font-bold">Cuéntanos tu opinión</h3>
+      <h3 className="text-xl font-bold">Cuéntenos su opinión</h3>
       <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
         <label htmlFor="sitio-web">No llenar este campo</label>
         <input id="sitio-web" name="botcheck" tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} />
@@ -101,8 +101,8 @@ export default function OpinionForm() {
         <Send size={18} /> {status === "sending" ? "Enviando..." : "Enviar opinión"}
       </button>
       <div role="status" aria-live="polite" className="mt-3 text-sm">
-        {status === "sent" && <p className="flex items-center gap-2 font-semibold text-green-800"><CheckCircle2 size={18} /> Gracias, recibimos tu comentario</p>}
-        {status === "error" && <p className="flex items-center gap-2 font-semibold text-red-700"><AlertTriangle size={18} /> No se pudo enviar. Inténtalo de nuevo.</p>}
+        {status === "sent" && <p className="flex items-center gap-2 font-semibold text-green-800"><CheckCircle2 size={18} /> Gracias, recibimos su comentario</p>}
+        {status === "error" && <p className="flex items-center gap-2 font-semibold text-red-700"><AlertTriangle size={18} /> No se pudo enviar. Inténtelo de nuevo.</p>}
       </div>
     </form>
   );
