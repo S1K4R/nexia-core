@@ -74,6 +74,11 @@ export default function Header() {
               </a>
             </li>
           ))}
+          <li>
+            <a href="/clientes" className={`ml-2 rounded border px-3 py-2 text-sm font-semibold transition-colors ${dark ? "border-amarillo text-amarillo hover:bg-amarillo hover:text-carbon" : "border-carbon hover:bg-carbon hover:text-white"}`}>
+              Vista simple
+            </a>
+          </li>
         </ul>
         <button
           type="button"
@@ -94,6 +99,9 @@ export default function Header() {
             </a>
           </li>
         ))}
+        <li>
+          <a href="/clientes" className="flex min-h-11 items-center text-base font-semibold text-amarillo">Vista simple para clientes</a>
+        </li>
       </ul>
     </header>
   );
